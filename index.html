@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Developed by Donemmynaija Software Development" />
+  <meta name="description" content="Executive Web CV & Portfolio of Emmanuel Kolawole Adeyemi (Don Emmy) — Developed by Donemmynaija Software Development." />
+  <title>Emmanuel Kolawole Adeyemi (Don Emmy) | Donemmynaija Software Development</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Linked Stylesheet: Donemmynaija.css -->
+  <link rel="stylesheet" href="Donemmynaija.css" />
+</head>
+<body class="Donemmynaija_Body">
+
+  <!-- Toast Notification -->
+  <div id="Donemmynaija_Toast" class="Donemmynaija_Toast Donemmynaija_NoPrint hidden" role="status" aria-live="polite">
+    <div class="Donemmynaija_ToastInner">
+      <span class="Donemmynaija_ToastDot"></span>
+      <span id="Donemmynaija_ToastMessage">Ready</span>
+    </div>
+  </div>
+
+  <!-- Education Certificate Modal -->
+  <div id="Donemmynaija_CertModal" class="Donemmynaija_ModalBackdrop Donemmynaija_NoPrint hidden" role="dialog" aria-modal="true" aria-labelledby="Donemmynaija_CertModalTitle">
+    <div class="Donemmynaija_ModalCard">
+      <div class="Donemmynaija_ModalHeader">
+        <div>
+          <span id="Donemmynaija_CertModalIssuer" class="Donemmynaija_Kicker">Verified Credential</span>
+          <h3 id="Donemmynaija_CertModalTitle">Certificate Preview</h3>
+        </div>
+        <button type="button" id="Donemmynaija_CertCloseBtn" class="Donemmynaija_BtnGhost Donemmynaija_CertCloseBtn" aria-label="Close certificate preview">Close</button>
+      </div>
+      <div class="Donemmynaija_ModalBody">
+        <div id="Donemmynaija_CertImageGallery" class="Donemmynaija_CertImageGallery"></div>
+        <div class="Donemmynaija_CertPreviewBox">
+          <div class="Donemmynaija_CertSeal">VERIFIED RECORD</div>
+          <h4 id="Donemmynaija_CertModalCourse"></h4>
+          <p id="Donemmynaija_CertModalDetails"></p>
+          <div id="Donemmynaija_CertModalMeta" class="Donemmynaija_CertMeta"></div>
+        </div>
+        <div class="Donemmynaija_CertUploadRow">
+          <label for="Donemmynaija_CertImageInput" class="Donemmynaija_BtnGhost">Attach Certificate Image</label>
+          <input id="Donemmynaija_CertImageInput" type="file" accept="image/*" class="hidden" />
+          <span class="Donemmynaija_CertNote">
+            <strong>Holder:</strong> Emmanuel Kolawole Adeyemi (Don Emmy) &bull; <strong>Developed by Donemmynaija Software Development</strong>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="Donemmynaija_Nav Donemmynaija_NoPrint">
+    <div class="Donemmynaija_Container Donemmynaija_NavRow">
+      <a href="#Donemmynaija_Overview" class="Donemmynaija_BrandLink">
+        <span class="Donemmynaija_BrandBox">DEN</span>
+        <span class="Donemmynaija_BrandMeta">
+          <strong class="Donemmynaija_BrandTitle">DON EMMY</strong>
+          <small class="Donemmynaija_BrandSub">Donemmynaija CV</small>
+        </span>
+      </a>
+
+      <nav class="Donemmynaija_DesktopNav" aria-label="Primary Navigation">
+        <a href="#Donemmynaija_Overview">Overview</a>
+        <a href="#Donemmynaija_TechStack">Tech Stack</a>
+        <a href="#Donemmynaija_Experience">Experience</a>
+        <a href="#Donemmynaija_Projects">Projects</a>
+        <a href="#Donemmynaija_Education">Credentials</a>
+        <a href="#Donemmynaija_Contact">Contact</a>
+      </nav>
+
+      <div class="Donemmynaija_NavActions">
+        <button type="button" id="Donemmynaija_ThemeBtn" class="Donemmynaija_BtnGhost" title="Toggle Light Print-Preview Mode">
+          <span id="Donemmynaija_ThemeLabel">Print Preview</span>
+        </button>
+        <button type="button" id="Donemmynaija_PdfBtn" class="Donemmynaija_BtnCyan">
+          <span>Save PDF</span>
+        </button>
+        <button type="button" id="Donemmynaija_MenuBtn" class="Donemmynaija_BtnGhost Donemmynaija_MenuToggle" aria-label="Toggle Menu">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <div id="Donemmynaija_MobileMenu" class="Donemmynaija_MobileMenu hidden">
+      <a href="#Donemmynaija_Overview">Overview</a>
+      <a href="#Donemmynaija_TechStack">Tech Stack</a>
+      <a href="#Donemmynaija_Experience">Experience</a>
+      <a href="#Donemmynaija_Projects">Projects</a>
+      <a href="#Donemmynaija_Education">Education &amp; Credentials</a>
+      <a href="#Donemmynaija_Contact">Contact &amp; Referees</a>
+    </div>
+  </header>
+
+  <main id="Donemmynaija_MainContent" class="Donemmynaija_Container Donemmynaija_Main">
+
+    <!-- Linked Asset Status Banner (Shows Donemmynaija.css & Donemmynaija.js handshake) -->
+    <div id="Donemmynaija_LinkStatus" class="Donemmynaija_LinkBanner Donemmynaija_NoPrint">
+      <span class="Donemmynaija_LinkDot"></span>
+      <span id="Donemmynaija_LinkStatusText">index.html linked to Donemmynaija.css &amp; Donemmynaija.js</span>
+    </div>
+
+    <!-- 1. HERO / OVERVIEW -->
+    <section id="Donemmynaija_Overview" class="Donemmynaija_Card Donemmynaija_HeroCard Donemmynaija_Glow">
+      <div class="Donemmynaija_HeroTop">
+        <!-- Portrait Upload Block -->
+        <div class="Donemmynaija_PortraitWrap">
+          <div class="Donemmynaija_PortraitFrame">
+            <img id="Donemmynaija_PortraitImg" src="https://placehold.co/360x400/0b1572/00d4ff?text=EMMANUEL+ADEYEMI%0A(Don+Emmy)" alt="Emmanuel Kolawole Adeyemi (Don Emmy)" />
+            <label for="Donemmynaija_PortraitInput" class="Donemmynaija_PortraitOverlay Donemmynaija_NoPrint">
+              <span>Upload Portrait</span>
+              <small>JPG, PNG, WEBP</small>
+            </label>
+            <input id="Donemmynaija_PortraitInput" type="file" accept="image/*" class="hidden" />
+          </div>
+          <span class="Donemmynaija_PortraitHint Donemmynaija_NoPrint">Click/hover photo to upload</span>
+        </div>
+
+        <!-- Identity & Contact -->
+        <div class="Donemmynaija_HeroInfo">
+          <div class="Donemmynaija_Pill">
+            FULL-STACK ENGINEERING &bull; CREATIVE DIRECTION &bull; DIGITAL MEDIA
+          </div>
+
+          <h1 class="Donemmynaija_Name">
+            EMMANUEL KOLAWOLE ADEYEMI <span>(Don Emmy)</span>
+          </h1>
+          <p class="Donemmynaija_RoleLine">
+            Full-Stack Software Engineer &nbsp;|&nbsp; Creative Director &nbsp;|&nbsp; Digital Media Executive
+          </p>
+
+          <div class="Donemmynaija_ContactGrid">
+            <div><strong>Location:</strong> Lagos, Nigeria</div>
+            <div><strong>Phone:</strong> +234 812 798 2357 | +234 704 142 2498</div>
+            <div><strong>Email:</strong> adeyemie90@yahoo.com | donemmynaija@yahoo.com</div>
+            <div>
+              <a href="https://www.linkedin.com/in/emmauel-adeyemi-aba4021ba" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span>&bull;</span>
+              <a href="https://github.com/Donemmynaija?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub (31+ Projects)</a>
+            </div>
+          </div>
+
+          <div class="Donemmynaija_Handles">
+            <span>@donemmynaijaceo</span>
+            <span>@donemmynaijagraphic</span>
+            <span>@donemmynaijasoftware</span>
+            <span>@donemmynaijamusicblog</span>
+          </div>
+        </div>
+
+        <!-- SVG Brand Monogram -->
+        <div class="Donemmynaija_MonogramWrap">
+          <svg class="Donemmynaija_Monogram" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="DEN Donemmynaija Monogram">
+            <circle cx="70" cy="70" r="66" fill="#080c16" stroke="#00d4ff" stroke-width="3" />
+            <circle cx="70" cy="70" r="59" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 4" />
+            <text x="70" y="75" text-anchor="middle" fill="#00d4ff" font-family="Inter, sans-serif" font-weight="800" font-size="34" letter-spacing="2">DEN</text>
+            <text x="70" y="96" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-weight="600" font-size="8.5" letter-spacing="1.4">DONEMMYNAIJA</text>
+            <path d="M42 106 H98" stroke="#00d4ff" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="Donemmynaija_SummaryBox">
+        <h2>Professional Summary</h2>
+        <p>
+          Multidisciplinary <strong>Full-Stack Software Engineer</strong>, <strong>Graphic Designer</strong>, and <strong>Digital Media Executive</strong> bridging software engineering, visual identity systems, video production, and digital music distribution. Founder and CEO of <strong>Donemmynaija Digital Broadcast</strong> (<span>donemmynaija.com</span> &amp; Donemmynaija TV), with <strong>31+ GitHub repositories</strong> and a track record of building full-stack web platforms and executing brand and streaming campaigns across Nigeria, Canada, and global platforms.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. PROGRAMMING LANGUAGES & TECHNICAL STACK -->
+    <section id="Donemmynaija_TechStack" class="Donemmynaija_Section">
+      <div class="Donemmynaija_SectionHead Donemmynaija_SectionFlex">
+        <div>
+          <span class="Donemmynaija_Kicker">01 // Engineering &amp; Creative Stack</span>
+          <h2>Programming Languages &amp; Technical Stack</h2>
+        </div>
+
+        <div id="Donemmynaija_FilterBar" class="Donemmynaija_FilterBar Donemmynaija_NoPrint" role="tablist" aria-label="Filter Technical Stack">
+          <button type="button" data-filter="all" class="Donemmynaija_FilterBtn is-active">All Stack</button>
+          <button type="button" data-filter="languages" class="Donemmynaija_FilterBtn">Languages</button>
+          <button type="button" data-filter="frameworks" class="Donemmynaija_FilterBtn">Frameworks &amp; UI</button>
+          <button type="button" data-filter="databases" class="Donemmynaija_FilterBtn">Databases &amp; Cloud</button>
+          <button type="button" data-filter="creative" class="Donemmynaija_FilterBtn">Creative &amp; Media</button>
+        </div>
+      </div>
+
+      <div id="Donemmynaija_StackGrid" class="Donemmynaija_StackGrid"></div>
+    </section>
+
+    <!-- 3. PROFESSIONAL EXPERIENCE -->
+    <section id="Donemmynaija_Experience" class="Donemmynaija_Section">
+      <div class="Donemmynaija_SectionHead">
+        <span class="Donemmynaija_Kicker">02 // Career &amp; Leadership Experience</span>
+        <h2>Professional Experience</h2>
+      </div>
+
+      <div class="Donemmynaija_Timeline">
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Founder, CEO &amp; Lead Developer / Creative Director</h3>
+            <span class="Donemmynaija_Badge">2016 – Present</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">Donemmynaija Digital Broadcast — Lagos, Nigeria</p>
+          <ul>
+            <li>Direct software engineering, graphic and animation design, video editing, and music promotion across <strong>donemmynaija.com</strong> and Donemmynaija TV.</li>
+            <li>Built and maintained <strong>31+ software repositories on GitHub</strong> and custom web platforms for corporate, hospitality, and music clients.</li>
+            <li>Led streaming and playlist campaigns across Audiomack, Boomplay, Spotify, YouTube Music, and ONErpm.</li>
+          </ul>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Graphic Design &amp; Visuals Tutor</h3>
+            <span class="Donemmynaija_Badge">2026</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">Torilo Academy — Lagos, Nigeria</p>
+          <p>Instructed students in visual design principles, brand layout systems, typography, and creative software tools.</p>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Teacher &amp; School Portal Developer</h3>
+            <span class="Donemmynaija_Badge">2026</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">Divine Grace Scholars School — Lagos, Nigeria</p>
+          <p>Delivered classroom instruction and academic mentorship while developing the school's multi-role digital management portal.</p>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Teacher &amp; Institutional Web Developer</h3>
+            <span class="Donemmynaija_Badge">2026</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">Front Range International School — Lekki, Lagos, Nigeria</p>
+          <p>Provided classroom instruction and student guidance while designing and building the school's responsive multi-section website.</p>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Production Manager, Graphic Designer &amp; Web Specialist</h3>
+            <span class="Donemmynaija_Badge">2025 – 2026</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">FM Event Production Company — Lekki, Lagos, Nigeria</p>
+          <p>Directed event visual production, motion animation graphics, web design, and video editing for live corporate and entertainment events.</p>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Digital Media, Web &amp; Graphic Design Specialist</h3>
+            <span class="Donemmynaija_Badge">2023 – 2026</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">Flobb Cleaning, Skip Your Laundry, Uncle Stans Food &amp; Resoc Properties — Lagos</p>
+          <p>Delivered graphic and animation designs, web interfaces, video editing, and social media management across cleaning, laundry, food, and real estate brands.</p>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>International &amp; Commercial Freelance Graphic Designer</h3>
+            <span class="Donemmynaija_Badge">2022 – Present</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">TLB Import &amp; Export Conglomerate Ltd (Canada) &amp; Newtins Swap4Cash Exchange Ltd (Canada)</p>
+          <p>Created remote brand visual assets and animation designs for Canadian enterprises alongside local commercial and entertainment clients.</p>
+        </article>
+
+        <article class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <div class="Donemmynaija_ExpTop">
+            <h3>Digital Marketing, Web &amp; Graphic Design Officer &amp; Earlier Roles</h3>
+            <span class="Donemmynaija_Badge">2011 – 2022</span>
+          </div>
+          <p class="Donemmynaija_ExpOrg">JSK Consulting Group, Mumble Restaurant, Digiphones &amp; Alausa Secretariat</p>
+          <p>Managed digital marketing, web design, and social media (2018–2022); previously served as an Administrative Clerk at Lagos State Governor's Office (Alausa Secretariat), secondary school teacher, and shoe manufacturing worker (2011–2015).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. KEY PROJECTS -->
+    <section id="Donemmynaija_Projects" class="Donemmynaija_Section">
+      <div class="Donemmynaija_SectionHead">
+        <span class="Donemmynaija_Kicker">03 // Software &amp; Web Portfolio</span>
+        <h2>Key Projects</h2>
+      </div>
+
+      <div class="Donemmynaija_TwoColGrid">
+        <div class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <h3>Divine Grace Scholars School Management Portal</h3>
+          <p>Multi-role educational management system with automated ID generation, subject registration, and fee-gated digital report cards.</p>
+        </div>
+        <div class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <h3>donemmynaija.com Music &amp; Video Promotion Platform</h3>
+          <p>Artist promotion, music/video showcase, and blog platform serving recording artists at home and abroad.</p>
+        </div>
+        <div class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <h3>Front Range International School &amp; Sylvia Ferrys Kitchen</h3>
+          <p>Responsive institutional and hospitality web applications featuring dynamic UI carousels, structured menus, and media galleries.</p>
+        </div>
+        <div class="Donemmynaija_Card Donemmynaija_GlowHover">
+          <h3>donemmynaijaPro Real Estate Application</h3>
+          <p>Property listing and search platform with filtering, role-based user access, and structured relational database support.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & CREDENTIALS -->
+    <section id="Donemmynaija_Education" class="Donemmynaija_Section">
+      <div class="Donemmynaija_SectionHead">
+        <span class="Donemmynaija_Kicker">04 // Degrees, Diplomas &amp; Certifications</span>
+        <h2>Education &amp; Credentials</h2>
+      </div>
+
+      <div class="Donemmynaija_TwoColGrid">
+        <div class="Donemmynaija_Card">
+          <span class="Donemmynaija_YearTag">2025</span>
+          <h3>Full-Stack Software Development Mastery (NestJS, Frontend &amp; Backend)</h3>
+          <p>Torilo Academy — Lagos, Nigeria</p>
+          <button type="button" class="Donemmynaija_CertViewBtn Donemmynaija_NoPrint" data-cert-id="torilo-2025">
+            Click to View Certificate
+          </button>
+        </div>
+        <div class="Donemmynaija_Card">
+          <span class="Donemmynaija_YearTag">2016</span>
+          <h3>Advanced Diploma in Web Design, Diploma in Web &amp; Multimedia, CompTIA A+</h3>
+          <p>New Horizons Computer Learning Centers — Lagos, Nigeria</p>
+          <div class="Donemmynaija_CertBtnGroup Donemmynaija_NoPrint">
+            <button type="button" class="Donemmynaija_CertViewBtn" data-cert-id="newhorizons-web-2016">
+              View Web Design Diploma
+            </button>
+            <button type="button" class="Donemmynaija_CertViewBtn" data-cert-id="newhorizons-multi-2016">
+              View Multimedia Diploma
+            </button>
+            <button type="button" class="Donemmynaija_CertViewBtn" data-cert-id="newhorizons-comptia-2016">
+              View CompTIA A+ Cert
+            </button>
+          </div>
+        </div>
+        <div class="Donemmynaija_Card">
+          <span class="Donemmynaija_YearTag">2012</span>
+          <h3>B.Sc. Economics / Sociology &amp; Leadership Development Training</h3>
+          <p>Joseph Ayo Babalola University (JABU) — Osun State, Nigeria</p>
+          <button type="button" class="Donemmynaija_CertViewBtn Donemmynaija_NoPrint" data-cert-id="jabu-2012">
+            Click to View Certificate
+          </button>
+        </div>
+        <div class="Donemmynaija_Card">
+          <span class="Donemmynaija_YearTag">2008 – 2010</span>
+          <h3>Crawford University Foundation (2010) &amp; Brainfield College NECO — 7 Credits (2008)</h3>
+          <p>Ogun State &amp; Lagos, Nigeria</p>
+          <div class="Donemmynaija_CertBtnGroup Donemmynaija_NoPrint">
+            <button type="button" class="Donemmynaija_CertViewBtn" data-cert-id="crawford-2010">
+              View Foundation Record
+            </button>
+            <button type="button" class="Donemmynaija_CertViewBtn" data-cert-id="brainfield-neco-2008">
+              View NECO &amp; Testimonial
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. REFEREES & CONTACT -->
+    <section id="Donemmynaija_Contact" class="Donemmynaija_Card Donemmynaija_ContactCard">
+      <div class="Donemmynaija_ContactGridMain">
+        <div>
+          <span class="Donemmynaija_Kicker">05 // Referees</span>
+          <h2>Referees</h2>
+          <div class="Donemmynaija_RefGrid">
+            <div class="Donemmynaija_SubCard">
+              <strong>Mrs. Ololade Adeyemi</strong>
+              <span>+234 816 444 5519</span>
+            </div>
+            <div class="Donemmynaija_SubCard">
+              <strong>Mrs. Tosin Adeyemi</strong>
+              <span>+234 911 494 8832</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="Donemmynaija_DirectActions Donemmynaija_NoPrint">
+          <h3>Direct Contact</h3>
+          <div class="Donemmynaija_ActionRow">
+            <button type="button" id="Donemmynaija_CopyEmailBtn" class="Donemmynaija_BtnRoyal">Copy Email</button>
+            <a href="https://wa.me/2348127982357" target="_blank" rel="noopener noreferrer" class="Donemmynaija_BtnCyan">WhatsApp Direct</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="Donemmynaija_Footer">
+    <div class="Donemmynaija_Container Donemmynaija_FooterRow">
+      <span>
+        Copyright &copy; <span id="Donemmynaija_CopyrightYear">2015 – 2026</span> Emmanuel Kolawole Adeyemi (Don Emmy). All rights reserved.
+      </span>
+      <strong class="Donemmynaija_Attribution">
+        Developed by Donemmynaija Software Development
+      </strong>
+    </div>
+  </footer>
+
+  <!-- Linked JavaScript: Donemmynaija.js -->
+  <script src="Donemmynaija.js"></script>
+</body>
+</html>
